@@ -1980,14 +1980,8 @@ def page_books():
 <div style="text-align:center;margin-bottom:2rem;"><img src="/images/connor-book.jpg" alt="Dr. Connor Robertson - Author" width="300" height="300" loading="lazy" style="border-radius:12px;width:250px;height:250px;object-fit:cover;box-shadow:0 4px 20px rgba(0,0,0,0.15);"></div>
 <h1>Books by Dr. Connor Robertson</h1><p>Practical guides on wealth building, real estate, and entrepreneurship by Dr. Connor Robertson.</p>
 </div></section>
-<section class="sec"><div class="ctn">
-<h2>Choose a book for your next decision</h2>
-<ul>
-<li><strong>Buying a business.</strong> Start with <em>Creative Acquisitions</em> if you are evaluating a deal. Read <em>Built to Run</em> if your immediate goal is to build processes your team can run without you.</li>
-<li><strong>Choosing a real estate strategy.</strong> Start with <em>Buying Wealth</em> for a broad introduction to owning cash-flowing assets. Use <em>Buy The Building, Keep The Profits</em> for the decision to own your company’s premises, or <em>PadSplit Playbook</em> if you are exploring shared housing operations.</li>
-<li><strong>Starting sales conversations.</strong> Pick <em>The 7 Minute Phone Call</em> if you want to get more comfortable starting conversations by phone.</li>
-</ul>
-<div class="bkgrid">{cards}</div>
+<section class="sec"><div class="ctn"><div class="bkgrid">{cards}</div>
+<div style="text-align:center;margin-top:48px"><a href="/books/" class="btn-p">Browse All Books</a></div>
 </div></section>
 
 <section class="cta-banner"><div class="ctn">
