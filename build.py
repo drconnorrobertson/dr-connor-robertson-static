@@ -2698,6 +2698,14 @@ def page_business_acquisitions():
 <li><strong>Verify the deal.</strong> Reconcile reported earnings against source records, model cash after debt service and working capital, and confirm which contracts and relationships will transfer.</li>
 <li><strong>Plan the handoff.</strong> Identify who runs the business at close and how the seller will introduce key employees and customers. Use the <a href="/business-acquisitions/first-100-days-after-buying-a-business/">first 100 days guide</a> to assign owners and deadlines.</li>
 </ol>
+<h2>What would stop the acquisition after the first call?</h2>
+<p>Pick one claim that would change your decision and ask for a record that could prove it wrong. Suppose the broker says the owner takes Fridays off, and you need a business that can run without you on site. Who handled the last Friday rush order?</p>
+<ul>
+<li><strong>Trace the order.</strong> Ask for a redacted order ticket, the approval history and the dispatch record. Check who quoted the price, approved the exception and released the shipment.</li>
+<li><strong>Check a second Friday.</strong> A dispatcher may have shipped both orders while the owner approved both discounts by phone. Ask which decisions the dispatcher can make alone and who covers an absence.</li>
+<li><strong>Decide what to do next.</strong> If a manager handled both exceptions, test that pattern on a larger sample. If every exception went to the owner, ask who will take that responsibility after closing. If nobody can show how approvals work, pause before assuming the business fits your schedule.</li>
+</ul>
+<p>Use the <a href="/blog/business-broker-answers-verification-log/">broker verification log</a> to record the claim, evidence and open question. Bring unresolved approvals to the <a href="/business-acquisitions/owner-dependence-due-diligence/">owner dependence review</a> before planning the handoff.</p>
 <h2 class="fade-in">How Buying a Business Compares With Starting One</h2>
 <p class="fade-in">Building and buying create different risks. An acquisition may provide an existing team, customers, and operating history, but the buyer also inherits problems that may be hard to see before closing. The right choice depends on the quality of the target, the buyer's operating skills, financing, and the price.</p>
 <p class="fade-in">Start with a documented acquisition thesis: the industry, geography, cash flow needed after debt service, working-capital reserve, management depth, and risks you will not accept. Verify seller-reported earnings and customer relationships against records. The <a href="https://www.sba.gov/counseling/plan-your-business/" target="_blank" rel="noopener">SBA's business planning guidance</a> also recommends due diligence before buying an existing company.</p>
